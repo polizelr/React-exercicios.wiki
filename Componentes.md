@@ -21,6 +21,24 @@ Caso seja _.jsx_, é necessário importar o _React_
    export default primeiro
 ```
 
+Usando função anônima
+
+```
+   import React from 'react'
+
+   export default function (){
+       return <h1>Primeiro Componente!</h1>
+   }   
+```
+
+Usando _arrow function_
+
+```
+   import React from 'react'
+
+   export default () => <h1>Primeiro Componente!</h1>
+```
+
 **2.** Importá-lo no _index.js_
 
 ```
@@ -36,3 +54,4 @@ Caso seja _.jsx_, é necessário importar o _React_
        </div>
        , elemento)
 ```
+
