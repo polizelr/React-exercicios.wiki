@@ -2,7 +2,7 @@
 
 * JSX faz com que não haja a necessidade de manipular a DOM manualmente.
 
-* Possui uma sintaxe muito parecida com html 
+* Possui uma sintaxe muito parecida com _html _
 
 * Para utilizá-lo, há a necessidade de importar o React:
 
@@ -21,11 +21,12 @@ Obs: no contexto de JSX, utiliza-se {} para referenciar um trecho JS
        </div>
 ```
 
+* Como a aplicação possui apenas uma única página (SPA), todo conteúdo (inclusive o _html_) será gerado a partir do JS. Com o JSX, a geração desse conteúdo se torna mais simples, pois não há a necessidade de interagir com inúmeros métodos para manipular a DOM.
+
 **Exemplo:** Manipulação da DOM de forma manual
 
 ```
-   import ReactDOM from 'react-dom'
-
+   
    const lista = document.createElement('ul')
  
    let item = document.createElement('li')
