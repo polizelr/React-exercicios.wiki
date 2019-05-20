@@ -4,7 +4,7 @@ Elementos _html_ possuem propriedades que são utilizadas para personalizá-los 
 
 Também é possível ter propriedades dentro de componentes personalizados, que são recebidas através do parâmetro **_props_**
 
-Exemplo: _PrimeiroComponente.jsx_
+**Exemplo:** _PrimeiroComponente.jsx_
 
 ```
    import React from 'react'
