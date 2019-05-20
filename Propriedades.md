@@ -1,8 +1,8 @@
 # Props
 
-Elementos _html_ possuem propriedades que são utilizadas para personalizá-los ou para passar alguma informação para que sejam renderizados corretamente.
+Elementos _html_ possuem propriedades que são utilizadas para personalizar ou passar alguma informação para que sejam renderizados corretamente.
 
-Também é possível ter propriedades dentro de componentes personalizados, que são recebidas através do parâmetro **_props_**
+Componentes personalizados também possuem propriedades, que são recebidas através do parâmetro _props_.
 
 **Exemplo:** _PrimeiroComponente.jsx_
 
