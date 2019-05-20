@@ -1,8 +1,8 @@
 # JSX
 
-* JSX faz com que não haja a necessidade de manipular a DOM manualmente.
+* JSX faz com que não haja a necessidade de manipular a DOM
 
-* Possui uma sintaxe muito parecida com _html _
+* Possui uma sintaxe muito parecida com _html_
 
 * Para utilizá-lo, há a necessidade de importar o React:
 
@@ -12,7 +12,7 @@
 
 * Durante o build, JSX é convertido para JS.
 
-Obs: no contexto de JSX, utiliza-se {} para referenciar um trecho JS  
+**Obs:** no contexto de JSX, utiliza-se {} para referenciar um trecho JS  
 
 ```
    export default (props) =>
@@ -23,7 +23,7 @@ Obs: no contexto de JSX, utiliza-se {} para referenciar um trecho JS
 
 * Como a aplicação possui apenas uma única página (SPA), todo conteúdo (inclusive o _html_) será gerado a partir do JS. Com o JSX, a geração desse conteúdo se torna mais simples, pois não há a necessidade de interagir com inúmeros métodos para manipular a DOM.
 
-**Exemplo:** Manipulação da DOM de forma manual
+**Exemplo:** Manipulação da DOM  
 
 ```
    
