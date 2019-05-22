@@ -1,5 +1,7 @@
 # Props
 
+**Props são somente leitura**
+
 Elementos _html_ possuem propriedades que são utilizadas para personalizar ou passar alguma informação para que sejam renderizados corretamente.
 
 Componentes personalizados também possuem propriedades, que são recebidas através do parâmetro _props_.
