@@ -1,4 +1,6 @@
-Estratégias para o retorno de múltiplos elementos em um componente: 
+Estratégias para o retorno de múltiplos elementos a partir de um componente: 
+
+Obs: Múltiplos elementos significa elementos adjacentes, não aninhados
 
 **1. Div**
 
