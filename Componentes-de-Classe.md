@@ -19,7 +19,7 @@
 
 Em um componente funcional, a própria função será utilizada para renderizá-lo, uma vez que _react_ espera que o retorno de um componente funcional seja um _jsx_. Já no componente de classe, é necessário definir a função _render_. Essa função não recebe nenhum parâmetro, nem mesmo _props_, e retorna o _jsx_ que será utilizado para renderizar o componente. Para acessar as propriedades, utiliza-se o _this_.
 
-Para referenciar um método da classe, utiliza-se o _this.nomeMetodo_
+Para referenciar um método da classe, utiliza-se: _this.nomeMetodo_
 
 ## Função vs. Classe
 
